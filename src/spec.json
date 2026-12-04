@@ -1,0 +1,374 @@
+{
+  "title": "Gestione delle richieste di accesso agli atti",
+  "description": "Registra le richieste, controlla le scadenze e prepara il riepilogo semestrale per tipo di accesso.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "richieste",
+      "title": "Richieste di accesso",
+      "description": "Elenco delle pratiche, con stato e controlli da fare.",
+      "metrics": [
+        {
+          "label": "Da verificare",
+          "value": "4"
+        },
+        {
+          "label": "In attesa di risposta",
+          "value": "3"
+        },
+        {
+          "label": "Scadenze nei prossimi 30 giorni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Oggetto",
+        "Ufficio",
+        "Responsabile",
+        "Data di arrivo",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "A-2025-041",
+          "Civico",
+          "Interventi su piazza Lumo",
+          "Lavori e spazi",
+          "Vela",
+          "03/06/2025",
+          "03/07/2025",
+          "Verifica completezza"
+        ],
+        [
+          "A-2025-042",
+          "Generalizzato",
+          "Spese per attività Nubi",
+          "Contabilità",
+          "Nilo",
+          "05/06/2025",
+          "05/07/2025",
+          "Da assegnare"
+        ],
+        [
+          "A-2025-043",
+          "Documentale",
+          "Atto di concessione Brina",
+          "Patrimonio",
+          "Leda",
+          "08/06/2025",
+          "08/07/2025",
+          "In valutazione"
+        ],
+        [
+          "A-2025-044",
+          "Civico",
+          "Manutenzioni del parco Vela",
+          "Lavori e spazi",
+          "Vela",
+          "10/06/2025",
+          "10/07/2025",
+          "Richiesta al controinteressato"
+        ],
+        [
+          "A-2025-045",
+          "Generalizzato",
+          "Incarichi del progetto Lumo",
+          "Personale",
+          "Nilo",
+          "12/06/2025",
+          "12/07/2025",
+          "In attesa di opposizione"
+        ],
+        [
+          "A-2025-046",
+          "Documentale",
+          "Verbale della commissione Nubi",
+          "Segreteria",
+          "Leda",
+          "15/06/2025",
+          "15/07/2025",
+          "Da integrare"
+        ],
+        [
+          "A-2025-047",
+          "Civico",
+          "Piano delle aree Brina",
+          "Lavori e spazi",
+          "Vela",
+          "18/06/2025",
+          "18/07/2025",
+          "Risposta da preparare"
+        ],
+        [
+          "A-2025-048",
+          "Generalizzato",
+          "Dati sulle iniziative Vela",
+          "Cultura",
+          "Nilo",
+          "20/06/2025",
+          "20/07/2025",
+          "Conclusa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Oggetto",
+        "Ufficio",
+        "Responsabile",
+        "Data di arrivo",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "controlli",
+      "title": "Controlli e scadenze",
+      "description": "Pratiche da seguire e prossimi passaggi.",
+      "metrics": [
+        {
+          "label": "Controlli da fare",
+          "value": "4"
+        },
+        {
+          "label": "Scadenze del mese",
+          "value": "3"
+        },
+        {
+          "label": "In attesa di controinteressato",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Controllo",
+        "Responsabile",
+        "Data controllo",
+        "Scadenza",
+        "Esito",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "A-2025-041",
+          "Civico",
+          "Verificare completezza",
+          "Vela",
+          "24/06/2025",
+          "03/07/2025",
+          "Da fare",
+          "In corso"
+        ],
+        [
+          "A-2025-042",
+          "Generalizzato",
+          "Individuare ufficio competente",
+          "Nilo",
+          "25/06/2025",
+          "05/07/2025",
+          "Da fare",
+          "In corso"
+        ],
+        [
+          "A-2025-043",
+          "Documentale",
+          "Controllare delega e atto",
+          "Leda",
+          "26/06/2025",
+          "08/07/2025",
+          "Completo",
+          "In valutazione"
+        ],
+        [
+          "A-2025-044",
+          "Civico",
+          "Inviare richiesta al controinteressato",
+          "Vela",
+          "27/06/2025",
+          "10/07/2025",
+          "Da fare",
+          "In attesa"
+        ],
+        [
+          "A-2025-045",
+          "Generalizzato",
+          "Valutare opposizione ricevuta",
+          "Nilo",
+          "30/06/2025",
+          "12/07/2025",
+          "Da fare",
+          "In attesa"
+        ],
+        [
+          "A-2025-046",
+          "Documentale",
+          "Chiedere integrazione",
+          "Leda",
+          "01/07/2025",
+          "15/07/2025",
+          "Da fare",
+          "Da integrare"
+        ],
+        [
+          "A-2025-047",
+          "Civico",
+          "Preparare risposta",
+          "Vela",
+          "02/07/2025",
+          "18/07/2025",
+          "Da fare",
+          "In corso"
+        ],
+        [
+          "A-2025-048",
+          "Generalizzato",
+          "Archiviare esito",
+          "Nilo",
+          "03/07/2025",
+          "20/07/2025",
+          "Completo",
+          "Conclusa"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Controllo",
+        "Responsabile",
+        "Data controllo",
+        "Scadenza",
+        "Esito",
+        "Stato"
+      ]
+    },
+    {
+      "id": "registro-semestrale",
+      "title": "Registro semestrale",
+      "description": "Riepilogo delle richieste concluse, distinto per tipo di accesso.",
+      "metrics": [
+        {
+          "label": "Richieste nel semestre",
+          "value": "8"
+        },
+        {
+          "label": "Civiche",
+          "value": "3"
+        },
+        {
+          "label": "Generalizzate",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Oggetto",
+        "Data di arrivo",
+        "Data di esito",
+        "Esito",
+        "Ufficio",
+        "Responsabile"
+      ],
+      "rows": [
+        [
+          "A-2025-034",
+          "Civico",
+          "Lavori in via delle Lanterne",
+          "08/01/2025",
+          "25/01/2025",
+          "Accolta",
+          "Lavori e spazi",
+          "Vela"
+        ],
+        [
+          "A-2025-035",
+          "Generalizzato",
+          "Spese per il mercato Brina",
+          "12/01/2025",
+          "04/02/2025",
+          "Accolta in parte",
+          "Contabilità",
+          "Nilo"
+        ],
+        [
+          "A-2025-036",
+          "Documentale",
+          "Atto di assegnazione Nubi",
+          "20/02/2025",
+          "06/03/2025",
+          "Accolta",
+          "Patrimonio",
+          "Leda"
+        ],
+        [
+          "A-2025-037",
+          "Civico",
+          "Interventi sul giardino Lumo",
+          "11/03/2025",
+          "27/03/2025",
+          "Non accolta",
+          "Lavori e spazi",
+          "Vela"
+        ],
+        [
+          "A-2025-038",
+          "Generalizzato",
+          "Incarichi per il piano Vela",
+          "02/04/2025",
+          "19/04/2025",
+          "Accolta",
+          "Personale",
+          "Nilo"
+        ],
+        [
+          "A-2025-039",
+          "Documentale",
+          "Verbale del gruppo Brina",
+          "06/05/2025",
+          "22/05/2025",
+          "Accolta",
+          "Segreteria",
+          "Leda"
+        ],
+        [
+          "A-2025-040",
+          "Civico",
+          "Piano delle aree Nubi",
+          "15/05/2025",
+          "02/06/2025",
+          "Accolta in parte",
+          "Lavori e spazi",
+          "Vela"
+        ],
+        [
+          "A-2025-033",
+          "Generalizzato",
+          "Attività culturali Lumo",
+          "18/12/2024",
+          "10/01/2025",
+          "Non accolta",
+          "Cultura",
+          "Nilo"
+        ]
+      ],
+      "form": [
+        "Numero pratica",
+        "Tipo di accesso",
+        "Oggetto",
+        "Data di arrivo",
+        "Data di esito",
+        "Esito",
+        "Ufficio",
+        "Responsabile"
+      ]
+    }
+  ],
+  "theme": {
+    "palette": "bordeaux-oro",
+    "fonts": "classico"
+  }
+}
