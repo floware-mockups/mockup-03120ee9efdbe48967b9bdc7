@@ -122,7 +122,8 @@
         "Data di arrivo",
         "Scadenza",
         "Stato"
-      ]
+      ],
+      "view": "cards"
     },
     {
       "id": "controlli",
@@ -375,7 +376,7 @@
     {
       "name": "ClassificazioneAccesso",
       "title": "Classificazione delle richieste",
-      "description": "Propone una tipologia solo per le richieste senza classificazione, con motivazione e conferma dell’operatore.",
+      "description": "Analisi guidata, revisione dell’operatore e bozza dopo conferma.",
       "role": "section",
       "pageId": "richieste",
       "position": "top"
