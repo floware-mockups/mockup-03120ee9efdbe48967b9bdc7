@@ -370,5 +370,15 @@
   "theme": {
     "palette": "bordeaux-oro",
     "fonts": "classico"
-  }
+  },
+  "custom": [
+    {
+      "name": "ClassificazioneAccesso",
+      "title": "Classificazione delle richieste",
+      "description": "Propone una tipologia solo per le richieste senza classificazione, con motivazione e conferma dell’operatore.",
+      "role": "section",
+      "pageId": "richieste",
+      "position": "top"
+    }
+  ]
 }
