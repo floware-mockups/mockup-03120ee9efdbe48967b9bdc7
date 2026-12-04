@@ -366,6 +366,36 @@
         "Ufficio",
         "Responsabile"
       ]
+    },
+    {
+      "id": "preparazione-riscontri",
+      "title": "Preparazione dei riscontri",
+      "description": "Testo dagli appunti con controlli su date, sigle e frasi lunghe, numero progressivo e archivio. Dati di esempio inventati.",
+      "metrics": [],
+      "columns": [],
+      "rows": [],
+      "form": [],
+      "kind": "compose",
+      "compose": {
+        "header": [
+          "COMUNE DI BORGOVERDE",
+          "Il Segretario comunale"
+        ],
+        "documentName": "Circolare",
+        "place": "Borgoverde",
+        "signature": "Il Segretario comunale",
+        "recipients": "Ai Responsabili di Area",
+        "tones": [
+          "formale",
+          "cordiale",
+          "di sollecito"
+        ],
+        "maxWords": 25,
+        "example": {
+          "subject": "Piano delle ferie del personale",
+          "notes": "ricordare a tutti ferie entro 31/4, mod. nuovo da usare (allegato), chi non lo fa decide il resp. di area. mandare a Personale. grazie"
+        }
+      }
     }
   ],
   "theme": {
@@ -379,6 +409,14 @@
       "description": "Analisi guidata, revisione dell’operatore e bozza dopo conferma.",
       "role": "section",
       "pageId": "richieste",
+      "position": "top"
+    },
+    {
+      "name": "BozzaRiscontroCollegata",
+      "title": "Bozza da una pratica",
+      "description": "Selezione dalle richieste, preparazione del testo modificabile e archivio temporaneo delle bozze.",
+      "role": "section",
+      "pageId": "preparazione-riscontri",
       "position": "top"
     }
   ]
